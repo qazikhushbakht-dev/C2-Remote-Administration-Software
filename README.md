@@ -1,4 +1,4 @@
-# C2-Remote-Administration-Software
+
 # C2 Remote Administration Software
 
 A modular Command & Control (C2) and remote administration lab framework designed to study persistent client-server transport, session routing, and operator-assisted administration in isolated Windows 10 environments.
